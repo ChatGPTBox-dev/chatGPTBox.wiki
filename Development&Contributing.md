@@ -37,4 +37,8 @@ Site Adapters: https://github.com/josStorer/chatGPTBox/blob/master/src/content-s
 
 Selection tools: https://github.com/josStorer/chatGPTBox/blob/master/src/content-script/selection-tools/index.mjs
 
+History commits: https://github.com/josStorer/chatGPT-search-engine-extension/commits/main
+
+History releases: https://github.com/josStorer/chatGPT-search-engine-extension/releases
+
 // TODO more guidelines
