@@ -1,6 +1,6 @@
 ## Basic Usage
 
-Install this extension and click on the extension icon, you will see the setting panel, it is recommended to create an API key
+[Install](https://github.com/josStorer/chatGPTBox/wiki/Install) this extension and click on the extension icon, you will see the setting panel, it is recommended to create an API key
 
 <img width=350 src="https://user-images.githubusercontent.com/13366013/225511313-fe7f12a4-5c0b-4c00-9f34-7cf1af656367.png"/>
 
