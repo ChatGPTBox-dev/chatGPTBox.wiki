@@ -4,6 +4,10 @@
 
 <img width=350 src="https://user-images.githubusercontent.com/13366013/225511313-fe7f12a4-5c0b-4c00-9f34-7cf1af656367.png"/>
 
+### `Right click` -> `ChatGPTBox` to call up the chat box
+
+<img width=350 src="https://user-images.githubusercontent.com/13366013/225531057-948eee2a-fb15-4f10-aa8d-f20e90c61e1b.png"/>
+
 ## Others
 
 ### Want to disable selection tools?
