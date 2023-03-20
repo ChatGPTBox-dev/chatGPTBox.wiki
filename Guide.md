@@ -8,6 +8,20 @@
 
 <img width=350 src="https://user-images.githubusercontent.com/13366013/225531057-948eee2a-fb15-4f10-aa8d-f20e90c61e1b.png"/>
 
+## Custom Site
+
+1. Open `Advanced` Panel and scroll down.
+2. Set `Custom Site Regex` to match your website. e.g. arxiv
+3. Set `Input Query`, `Append Query`, `Prepend Query` to meet [document.querySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+4. Example
+
+   <img width=350 src="https://user-images.githubusercontent.com/13366013/226227027-7e67eb23-ea1a-4ad9-ba2b-e2a9b6392530.png"/>
+
+5. As an example, open https://arxiv.org/
+6. `Ask ChatGPT` should display
+
+   ![image](https://user-images.githubusercontent.com/13366013/226227199-0e7e57ed-1b19-4a73-ae30-a6769f3fa823.png)
+
 ## Others
 
 ### Want to disable selection tools?
