@@ -1,5 +1,3 @@
-# Waiting for store review
-
 ### Install to Chrome/Edge
 
 1. Download `chromium.zip` from [Releases](https://github.com/josStorer/chatGPTBox/releases).
