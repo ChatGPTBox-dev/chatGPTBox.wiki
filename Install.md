@@ -1,3 +1,5 @@
+# After installation, you must refresh the page or restart the browser
+
 ### Install to Chrome/Edge
 
 1. Download `chromium.zip` from [Releases](https://github.com/josStorer/chatGPTBox/releases).
