@@ -1,3 +1,5 @@
+# After installation, you must refresh the page or restart the browser
+
 ## Basic Usage
 
 [Install](https://github.com/josStorer/chatGPTBox/wiki/Install) this extension and click on the extension icon, you will see the setting panel, it is recommended to create an API key
