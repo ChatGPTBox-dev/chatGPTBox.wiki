@@ -1,5 +1,30 @@
 # After installation, you must refresh the page or restart the browser
 
+## App Store
+
+[![Chrome][Chrome-image]][Chrome-url]
+[![Edge][Edge-image]][Edge-url]
+[![Firefox][Firefox-image]][Firefox-url]
+[![Safari][Safari-image]][Safari-url]
+
+[Chrome-image]: https://img.shields.io/badge/-Chrome-brightgreen?logo=google-chrome&logoColor=white
+
+[Chrome-url]: https://chrome.google.com/webstore/detail/chatgptbox/eobbhoofkanlmddnplfhnmkfbnlhpbbo
+
+[Edge-image]: https://img.shields.io/badge/-Edge-blue?logo=microsoft-edge&logoColor=white
+
+[Edge-url]: https://microsoftedge.microsoft.com/addons/detail/fission-chatbox-best/enjmfilpkbbabhgeoadmdpjjpnahkogf
+
+[Firefox-image]: https://img.shields.io/badge/-Firefox-orange?logo=firefox-browser&logoColor=white
+
+[Firefox-url]: https://addons.mozilla.org/firefox/addon/chatgptbox/
+
+[Safari-image]: https://img.shields.io/badge/-Safari-blue?logo=safari&logoColor=white
+
+[Safari-url]: https://apps.apple.com/app/fission-chatbox/id6446611121
+
+## Manual Installation
+
 ### Install to Chrome/Edge
 
 1. Download `chromium.zip` from [Releases](https://github.com/josStorer/chatGPTBox/releases).
