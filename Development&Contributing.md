@@ -3,7 +3,7 @@
 Clone the repo, and then
 
 ```bash
-npm run install
+npm install
 npm run build
 npm run build:safari # if you are building for safari
 ```
@@ -13,7 +13,7 @@ npm run build:safari # if you are building for safari
 Clone the repo, and then
 
 ```bash
-npm run install
+npm install
 npm run dev
 ```
 
@@ -40,5 +40,3 @@ Selection tools: https://github.com/josStorer/chatGPTBox/blob/master/src/content
 History commits: https://github.com/josStorer/chatGPT-search-engine-extension/commits/main
 
 History releases: https://github.com/josStorer/chatGPT-search-engine-extension/releases
-
-// TODO more guidelines
