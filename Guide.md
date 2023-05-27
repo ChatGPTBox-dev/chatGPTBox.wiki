@@ -12,6 +12,8 @@
 
 ## Custom Site
 
+A better example: https://github.com/josStorer/chatGPTBox/issues/351#issuecomment-1552952771
+
 1. Open `Advanced` Panel and scroll down.
 2. Set `Custom Site Regex` to match your website. e.g. arxiv
 3. Set `Input Query`, `Append Query`, `Prepend Query` to meet [document.querySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
