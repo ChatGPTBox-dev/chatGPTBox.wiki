@@ -7,6 +7,8 @@
 [![Firefox][Firefox-image]][Firefox-url]
 [![Safari][Safari-image]][Safari-url]
 
+Since v2.3.6, Apple App Store has consistently rejected new versions of this extension for the reason "4.3.0 Design: Spam" and has not provided any substantial explanation for the problem. Despite I've do some efforts, I still failed to overcome this issue. I no longer plan to continue updating this extension for Safari. Please use some other browsers or [manually install the extension for Safari](https://github.com/josStorer/chatGPTBox/wiki/Install#install-to-safarimacos).
+
 [Chrome-image]: https://img.shields.io/badge/-Chrome-brightgreen?logo=google-chrome&logoColor=white
 
 [Chrome-url]: https://chrome.google.com/webstore/detail/chatgptbox/eobbhoofkanlmddnplfhnmkfbnlhpbbo
