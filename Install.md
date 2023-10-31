@@ -71,8 +71,9 @@ Since v2.3.6, Apple App Store has consistently rejected new versions of this ext
 1. Download `safari.dmg` from [Releases](https://github.com/josStorer/chatGPTBox/releases).
 2. Double-click `safari.dmg` to open it and drag the extension’s icon to your Applications folder
 3. Run this extension in your Applications folder
-4. Click `Quit and Open Safari Settings...`
-5. Click `Advanced` in Safari Settings and then turn on `Show Develop menu in menu bar`
-6. Click `Develop` in Safari menu bar and then turn on `Allow Unsigned Extensions`
-7. You will see this extension in Extensions of Safari Settings, turn on it
-8. Click `Always Allow on Every Website`
+4. Open System Settings, click `Privacy & Security`, scroll down, and click the `Open Anyway` button (Allow `App Store and identified developers` first)
+5. Click `Quit and Open Safari Settings...`
+6. Click `Advanced` in Safari Settings and then turn on `Show Develop menu in menu bar`
+7. Click `Develop` in Safari menu bar and then turn on `Allow Unsigned Extensions`
+8. You will see this extension in Extensions of Safari Settings, turn on it
+9. Click `Always Allow on Every Website`
